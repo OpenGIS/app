@@ -72,14 +72,22 @@ Full developer documentation lives in [docs/README.md](docs/README.md).
 Requires **Node 24** — the unit suite depends on `Intl.Locale.prototype.getTimeZones`.
 
 ```bash
-git clone https://github.com/OpenGIS/app.git
-npm install
-npm run dev     # http://localhost:5174
-npm run build   # production build to dist/
-npm run preview # build, then serve the production build at http://127.0.0.1:4173
-```
+# Clone locally
+git clone https://github.com/OpenGIS/app.git ogis-app
 
-E2E runs on a fresh machine also need the Chromium build: `npx playwright install chromium`.
+# Install dependencies
+cd ogis-app && npm install
+
+# Preview build in browser
+npm run preview
+
+# Builds for production (i.e. dist/)
+npm run build
+
+# Local development (HMR)
+npm run dev
+
+# E2E tests require Chromium
 
 ### Development workflow
 
